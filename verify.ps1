@@ -9,7 +9,7 @@ $Pack = Get-Content -LiteralPath $PackPath -Raw | ConvertFrom-Json
 
 switch ($Agent) {
   "claude-code" { $SkillRoot = Join-Path $HOME ".claude\skills" }
-  "codex" { $SkillRoot = Join-Path $HOME ".codex\skills" }
+  "codex" { $SkillRoot = Join-Path $HOME ".agents\skills" }
   default { $SkillRoot = $null }
 }
 
@@ -23,12 +23,18 @@ Write-Host "Checking $SkillRoot"
 Write-Host ""
 
 foreach ($Item in $Pack.skills) {
-  $ExpectedName = if ($Item.skill) { $Item.skill } else { $Item.name }
-  $Path = Join-Path $SkillRoot $ExpectedName
-
-  if (Test-Path $Path) {
-    Write-Host "[OK]      $ExpectedName"
+  $ExpectedNames = @()
+  if ($Item.verify) {
+    $ExpectedNames = @($Item.verify)
   } else {
-    Write-Host "[MISSING] $ExpectedName"
+    $ExpectedNames = @(if ($Item.skill) { $Item.skill } else { $Item.name })
+  }
+
+  $Missing = @($ExpectedNames | Where-Object { -not (Test-Path (Join-Path $SkillRoot $_)) })
+
+  if ($Missing.Count -eq 0) {
+    Write-Host "[OK]      $($Item.name)"
+  } else {
+    Write-Host "[MISSING] $($Item.name) -> $($Missing -join ', ')"
   }
 }

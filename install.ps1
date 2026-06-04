@@ -11,6 +11,7 @@ if (-not (Test-Path $PackPath)) {
 }
 
 $Pack = Get-Content -LiteralPath $PackPath -Raw | ConvertFrom-Json
+$NpxCommand = if ($IsWindows -or $env:OS -eq "Windows_NT") { "npx.cmd" } else { "npx" }
 
 foreach ($Item in $Pack.skills) {
   $Args = @("skills", "add", $Item.repo)
@@ -29,7 +30,7 @@ foreach ($Item in $Pack.skills) {
 
   Write-Host ""
   Write-Host "Installing $($Item.name) for $Agent..."
-  & npx @Args
+  & $NpxCommand @Args
 }
 
 Write-Host ""

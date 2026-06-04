@@ -47,6 +47,12 @@ Windows PowerShell:
 .\verify.ps1 -Agent claude-code
 ```
 
+For Codex, installed Skills are checked under `~/.agents/skills`:
+
+```powershell
+.\verify.ps1 -Agent codex
+```
+
 ## 使用方式
 
 安裝完成後，直接在你的 Agent 裡用自然語言呼叫即可：
