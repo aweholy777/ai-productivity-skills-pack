@@ -1,0 +1,14 @@
+# Skills List
+
+The authoritative install list is stored in `../../../skills-pack.json`.
+
+## Included Skills
+
+- `find-skills`: Natural-language Skill discovery from `https://github.com/vercel-labs/skills`, skill name `find-skills`.
+- `skill-creator`: Custom Skill creation from `https://github.com/anthropics/skills`, skill name `skill-creator`.
+- `anthropics-skills`: Official Anthropic Skills bundle from `https://github.com/anthropics/skills`.
+- `agent-browser`: Browser automation from `https://github.com/vercel-labs/agent-browser`, skill name `agent-browser`.
+- `superpowers`: Structured brainstorming from `https://github.com/obra/superpowers`.
+- `ui-ux-pro-max`: UI/UX design helper from `https://github.com/nextlevelbuilder/ui-ux-pro-max-skill`, skill name `ui-ux-pro-max`.
+- `humanizer-zh`: Chinese writing humanizer from `https://github.com/op7418/humanizer-zh`, skill name `humanizer-zh`.
+- `pptx-generator`: PowerPoint generator from `https://github.com/minimax-ai/skills`, skill name `pptx-generator`.

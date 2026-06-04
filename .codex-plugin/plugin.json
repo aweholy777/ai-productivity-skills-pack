@@ -1,0 +1,34 @@
+{
+  "name": "ai-productivity-skills-pack",
+  "version": "1.0.0",
+  "description": "Curated AI productivity skills pack for Claude Code, Codex, OpenClaw and compatible agents.",
+  "author": {
+    "name": "Personal"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "productivity",
+    "claude-code",
+    "codex",
+    "openclaw"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI Productivity Skills Pack",
+    "shortDescription": "Install and choose 8 high-value AI productivity Skills.",
+    "longDescription": "A curated pack that helps agents install and recommend Skills for discovery, skill creation, document work, browser automation, brainstorming, UI design, Chinese writing and PowerPoint generation.",
+    "developerName": "Personal",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills",
+      "Productivity"
+    ],
+    "defaultPrompt": [
+      "Install the productivity skills pack.",
+      "Which skill should I use for this task?",
+      "Help me create a custom skill."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

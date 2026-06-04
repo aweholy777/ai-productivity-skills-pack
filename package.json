@@ -1,0 +1,21 @@
+{
+  "name": "ai-productivity-skills-pack",
+  "version": "1.0.0",
+  "description": "Curated AI productivity skills pack installer for Claude Code, Codex, OpenClaw and compatible agents.",
+  "private": true,
+  "bin": {
+    "ai-productivity-skills-pack": "./bin/install.js"
+  },
+  "scripts": {
+    "install:claude": "node ./bin/install.js --agent claude-code",
+    "install:codex": "node ./bin/install.js --agent codex"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "openclaw",
+    "productivity"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,55 @@
+{
+  "name": "ai-productivity-skills-pack",
+  "version": "1.0.0",
+  "description": "Curated AI productivity skills pack for Claude Code, Codex, OpenClaw and compatible agents.",
+  "skills": [
+    {
+      "name": "find-skills",
+      "repo": "https://github.com/vercel-labs/skills",
+      "skill": "find-skills",
+      "summary": "Natural-language discovery for Agent Skills."
+    },
+    {
+      "name": "skill-creator",
+      "repo": "https://github.com/anthropics/skills",
+      "skill": "skill-creator",
+      "summary": "Create custom reusable Skills for repeated workflows."
+    },
+    {
+      "name": "anthropics-skills",
+      "repo": "https://github.com/anthropics/skills",
+      "skill": null,
+      "summary": "Anthropic official baseline Skills bundle."
+    },
+    {
+      "name": "agent-browser",
+      "repo": "https://github.com/vercel-labs/agent-browser",
+      "skill": "agent-browser",
+      "summary": "Browser automation for forms, screenshots, scraping and tests."
+    },
+    {
+      "name": "superpowers",
+      "repo": "https://github.com/obra/superpowers",
+      "skill": null,
+      "summary": "Structured brainstorming before implementation."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "skill": "ui-ux-pro-max",
+      "summary": "UI and UX design guidance for modern apps."
+    },
+    {
+      "name": "humanizer-zh",
+      "repo": "https://github.com/op7418/humanizer-zh",
+      "skill": "humanizer-zh",
+      "summary": "Make Chinese writing warmer and less machine-like."
+    },
+    {
+      "name": "pptx-generator",
+      "repo": "https://github.com/minimax-ai/skills",
+      "skill": "pptx-generator",
+      "summary": "Generate professional PowerPoint decks."
+    }
+  ]
+}
